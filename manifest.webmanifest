@@ -1,0 +1,1 @@
+{ "name": "Mocap Studio Kamera", "short_name": "Mocap Kamera", "start_url": "./", "display": "standalone", "background_color": "#161412", "theme_color": "#161412", "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }] }
