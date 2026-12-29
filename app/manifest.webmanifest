@@ -1,0 +1,1 @@
+{ "name": "Mocap Studio", "short_name": "Mocap", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "any", "background_color": "#161412", "theme_color": "#161412", "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }] }
