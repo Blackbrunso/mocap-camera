@@ -1,8 +1,8 @@
 // Keeps the app usable without internet. The networks are kept by the app itself (src/lib/nets.ts).
 // Also cuts the page off from other websites, which browsers ask for before they allow several threads.
 // The two lines below are filled in by tools/build_mobile.mjs.
-const VERSION = 'ec851f4c'
-const FILES = ["./","assets/calc-56e93ae9.wasm","assets/engine-CeVj-BdV.js","assets/engine-worker-C5e6kmSC.js","assets/index-BVxS-MiF.js","assets/index-UDb21A4L.css","assets/ort.wasm.bundle.min-Chhgiksd.js","assets/ort.wasm.bundle.min-z5jL39zt.js","assets/ort.webgpu.bundle.min-C0LOgEs6.js","assets/ort.webgpu.bundle.min-MC5HaHTW.js","assets/rolldown-runtime-I1t7kcUN.js","icon.png","index.html","manifest.webmanifest"]
+const VERSION = 'b4d1ee2a'
+const FILES = ["./","assets/calc-46530354.wasm","assets/engine-D2k2mbD-.js","assets/engine-worker-DVqTJP2U.js","assets/index-C37s-UtS.css","assets/index-ksdvXZfC.js","assets/ort.wasm.bundle.min-Chhgiksd.js","assets/ort.wasm.bundle.min-DliKUsf-.js","assets/ort.webgpu.bundle.min-C0LOgEs6.js","assets/ort.webgpu.bundle.min-CFXuGcIF.js","assets/rolldown-runtime-I1t7kcUN.js","icon.png","index.html","manifest.webmanifest"]
 const NAME = `app-${VERSION}`
 
 self.addEventListener('install', (e) => e.waitUntil((async () => {
@@ -29,7 +29,8 @@ self.addEventListener('fetch', (e) => {
     // files with a fingerprint in their name never change
     if (kept && url.includes('/assets/')) return apart(kept)
     try {
-      const r = await fetch(e.request)
+      // the page itself is always asked for anew: otherwise a new version only shows when the app is opened the second time
+      const r = await fetch(e.request.mode === 'navigate' ? new Request(url, { cache: 'no-cache' }) : e.request)
       return r.ok || !kept ? apart(r) : apart(kept)
     } catch (x) {
       if (kept) return apart(kept)
