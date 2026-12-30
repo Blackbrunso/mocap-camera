@@ -8,7 +8,7 @@ Die Kameraseite von Mocap Studio. Sie macht ein Handy oder Tablet zur Kamera fü
 
 ## App fürs Handy (`app/`)
 
-Mocap Studio auf dem Handy selbst: aufnehmen, auf dem Handy rechnen lassen oder an den eigenen PC schicken. Das Rechnen passiert auf dem Handy, dafür lädt es einmal etwa 120 MB. Videos verlassen die eigenen Geräte nicht.
+Mocap Studio auf dem Handy selbst: aufnehmen, auf dem Handy rechnen lassen oder an den eigenen PC schicken. Das Rechnen passiert auf dem Handy, dafür lädt es einmal etwa 110 MB. Videos verlassen die eigenen Geräte nicht.
 
 Fremde Bestandteile und ihre Lizenzen: `app/licenses.txt`. Die Körpermodelle `pose` und `body` stehen unter der SAM License von Meta (`app/models/LICENSE-pose-body.txt`).
 
@@ -23,6 +23,6 @@ The camera page of Mocap Studio. It turns a phone or tablet into a camera for th
 
 ## App for phones (`app/`)
 
-Mocap Studio on the phone itself: record, let the phone calculate, or send the video to your own PC. The calculation runs on the phone, which downloads about 120 MB once for it. Videos do not leave your own devices.
+Mocap Studio on the phone itself: record, let the phone calculate, or send the video to your own PC. The calculation runs on the phone, which downloads about 110 MB once for it. Videos do not leave your own devices.
 
 Parts by others and their licences: `app/licenses.txt`. The body models `pose` and `body` are under Meta's SAM License (`app/models/LICENSE-pose-body.txt`).
